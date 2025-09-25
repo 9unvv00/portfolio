@@ -20,6 +20,7 @@
   - [Shell 스터디](https://www.notion.so/shell-study-204beddc787980668cbee44b23670f18?pvs=21)
   - [Shell 프로젝트] 2025.07.16 ~ 2025.10.20 예정
 - 관심 분야: Forensics 실습 · CTF 포렌식
+- 포렌식 CTF 순서흐름 : https://claude.ai/public/artifacts/7a33f438-ec1e-4718-80d8-d57a538a6aa1
 
 ---
 
